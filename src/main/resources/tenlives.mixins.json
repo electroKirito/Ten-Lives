@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "bear.tenlives.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"PlayerManagerMixin",
+		"ServerPlayerEntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

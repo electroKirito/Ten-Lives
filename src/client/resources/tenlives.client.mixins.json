@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "bear.tenlives.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "DeathScreenMixin",
+    "ExampleClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}
